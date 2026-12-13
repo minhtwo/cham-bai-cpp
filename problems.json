@@ -1,0 +1,4 @@
+[
+ {"title":"Tổng hai số","statement":"Nhập hai số nguyên a và b. In ra tổng a + b.\n\nInput: một dòng chứa a và b.\nOutput: một số là tổng của a và b.","time_limit":3,"show_details":true,
+  "tests":[{"input":"1 2\n","output":"3\n"},{"input":"5 7\n","output":"12\n"},{"input":"-4 4\n","output":"0\n"}]}
+]
