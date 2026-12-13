@@ -1,4 +1,200 @@
-[
- {"title":"Tổng hai số","statement":"Nhập hai số nguyên a và b. In ra tổng a + b.\n\nInput: một dòng chứa a và b.\nOutput: một số là tổng của a và b.","time_limit":3,"show_details":true,
-  "tests":[{"input":"1 2\n","output":"3\n"},{"input":"5 7\n","output":"12\n"},{"input":"-4 4\n","output":"0\n"}]}
-]
+{
+ "categories": [
+  {
+   "id": "nhap-xuat",
+   "name": "Nhập xuất cơ bản",
+   "problems": [
+    {
+     "id": "tong-hai-so",
+     "title": "Tổng hai số",
+     "statement": "Nhập hai số nguyên a và b. In ra tổng a + b.\n\nInput: một dòng chứa a và b.\nOutput: một số là tổng của a và b.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "1 2\n",
+       "output": "3\n"
+      },
+      {
+       "input": "5 7\n",
+       "output": "12\n"
+      },
+      {
+       "input": "-4 4\n",
+       "output": "0\n"
+      }
+     ]
+    },
+    {
+     "id": "chu-vi-hcn",
+     "title": "Chu vi hình chữ nhật",
+     "statement": "Nhập chiều dài a và chiều rộng b (số nguyên). In ra chu vi hình chữ nhật.\n\nInput: một dòng chứa a và b.\nOutput: chu vi.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "3 4\n",
+       "output": "14\n"
+      },
+      {
+       "input": "10 5\n",
+       "output": "30\n"
+      },
+      {
+       "input": "1 1\n",
+       "output": "4\n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "vong-lap",
+   "name": "Vòng lặp",
+   "problems": [
+    {
+     "id": "tong-1-den-n",
+     "title": "Tổng từ 1 đến n",
+     "statement": "Nhập số nguyên dương n. In ra tổng 1 + 2 + ... + n.\n\nInput: một số n.\nOutput: tổng.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "5\n",
+       "output": "15\n"
+      },
+      {
+       "input": "10\n",
+       "output": "55\n"
+      },
+      {
+       "input": "1\n",
+       "output": "1\n"
+      },
+      {
+       "input": "100\n",
+       "output": "5050\n"
+      }
+     ]
+    },
+    {
+     "id": "dem-so-chan",
+     "title": "Đếm số chẵn",
+     "statement": "Nhập n, sau đó nhập n số nguyên. Đếm xem có bao nhiêu số chẵn.\n\nInput: dòng 1 là n, dòng 2 là n số.\nOutput: số lượng số chẵn.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "5\n1 2 3 4 6\n",
+       "output": "3\n"
+      },
+      {
+       "input": "3\n1 3 5\n",
+       "output": "0\n"
+      },
+      {
+       "input": "4\n2 4 6 8\n",
+       "output": "4\n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mang-1-chieu",
+   "name": "Mảng 1 chiều",
+   "problems": [
+    {
+     "id": "tong-mang",
+     "title": "Tổng các phần tử",
+     "statement": "Nhập n, sau đó nhập mảng gồm n số nguyên. In ra tổng các phần tử.\n\nInput: dòng 1 là n, dòng 2 là n số.\nOutput: tổng.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "4\n1 2 3 4\n",
+       "output": "10\n"
+      },
+      {
+       "input": "1\n7\n",
+       "output": "7\n"
+      },
+      {
+       "input": "3\n-1 -2 -3\n",
+       "output": "-6\n"
+      }
+     ]
+    },
+    {
+     "id": "so-lon-nhat",
+     "title": "Số lớn nhất",
+     "statement": "Nhập n, sau đó nhập mảng gồm n số nguyên. In ra số lớn nhất.\n\nInput: dòng 1 là n, dòng 2 là n số.\nOutput: số lớn nhất.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "5\n3 9 2 7 1\n",
+       "output": "9\n"
+      },
+      {
+       "input": "3\n-5 -2 -8\n",
+       "output": "-2\n"
+      },
+      {
+       "input": "1\n4\n",
+       "output": "4\n"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "mang-2-chieu",
+   "name": "Mảng 2 chiều",
+   "problems": [
+    {
+     "id": "tong-moi-hang",
+     "title": "Tổng mỗi hàng",
+     "statement": "Nhập m và n, sau đó nhập ma trận m hàng n cột. In ra tổng của từng hàng, mỗi hàng một dòng.\n\nInput: dòng 1 là m n, tiếp theo là m dòng, mỗi dòng n số.\nOutput: m dòng, mỗi dòng là tổng một hàng.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "2 3\n1 2 3\n4 5 6\n",
+       "output": "6\n15\n"
+      },
+      {
+       "input": "1 2\n10 20\n",
+       "output": "30\n"
+      },
+      {
+       "input": "3 1\n1\n2\n3\n",
+       "output": "1\n2\n3\n"
+      }
+     ]
+    },
+    {
+     "id": "duong-cheo-chinh",
+     "title": "Đường chéo chính",
+     "statement": "Nhập n, sau đó nhập ma trận vuông n x n. In ra tổng các phần tử trên đường chéo chính.\n\nInput: dòng 1 là n, tiếp theo là n dòng, mỗi dòng n số.\nOutput: tổng đường chéo chính.",
+     "time_limit": 3,
+     "show_details": true,
+     "tests": [
+      {
+       "input": "2\n1 2\n3 4\n",
+       "output": "5\n"
+      },
+      {
+       "input": "3\n1 2 3\n4 5 6\n7 8 9\n",
+       "output": "15\n"
+      },
+      {
+       "input": "1\n9\n",
+       "output": "9\n"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
